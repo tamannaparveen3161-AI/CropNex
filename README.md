@@ -7,7 +7,7 @@ Build a production-quality, responsive web application called “KrishiRakshak A
 TAGLINE:
 
 “Detect Early. Predict Risk. Act Smart.”  
-
+      
 
 
 CORE PURPOSE:
