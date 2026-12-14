@@ -2060,9 +2060,7 @@ The key USP should be:
 
 Build the complete MVP now with polished UI, realistic demo data, working navigation, interactive dashboards, charts, map visualization, simulated AI processing, and all core workflows.
 
-This project was built with [Lovable](https://lovable.dev).
-
-**Live app**: https://crop-sentinel-hub.lovable.app
+**Live app**: https://cropnex-hub.vercel.app/
 
 ## Build with Lovable
 
